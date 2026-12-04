@@ -1,35 +1,20 @@
 {
-  "updated": "2026-12-03T21:17:17.695198+00:00",
-  "count": 2,
+  "updated": "2026-12-04T10:53:17.592663+00:00",
+  "count": 1,
   "stocks": [
     {
       "symbol": "SPY",
       "name": "State Street SPDR S&P 500 ETF",
       "sector": "대표지수",
-      "price": 739.07,
-      "change": 0.03,
-      "volume": 35306126,
-      "turnover": 26093698543,
-      "marketCap": 789607,
+      "price": 739.18,
+      "change": 0.04,
+      "volume": 35735299,
+      "turnover": 26414818315,
+      "marketCap": 789724,
       "yearHigh": 781.62,
       "yearLow": 629.28,
       "pos52": 72,
       "fromHigh": -5.4,
-      "nearHigh": false
-    },
-    {
-      "symbol": "VWO",
-      "name": "Vanguard FTSE Emerging Markets ETF",
-      "sector": "해외주식",
-      "price": 55.09,
-      "change": 0.09,
-      "volume": 11928893,
-      "turnover": 657162715,
-      "marketCap": 163483,
-      "yearHigh": 61.54,
-      "yearLow": 50.5,
-      "pos52": 42,
-      "fromHigh": -10.5,
       "nearHigh": false
     }
   ]
