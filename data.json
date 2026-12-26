@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:01:52.709385+00:00",
+  "updated": "2026-12-26T01:57:56.287212+00:00",
   "count": 44,
   "stocks": [
     {
@@ -85,7 +85,7 @@
       "change": 1.21,
       "volume": 13247148,
       "turnover": 3880222121,
-      "marketCap": 3556303,
+      "marketCap": 3558461,
       "yearHigh": 408.61,
       "yearLow": 259,
       "pos52": 23,
@@ -221,7 +221,7 @@
       "volume": 1999941,
       "turnover": 894793603,
       "marketCap": 834106,
-      "yearHigh": 447.5,
+      "yearHigh": 447.54,
       "yearLow": 293.89,
       "pos52": 100,
       "fromHigh": -0.0,
@@ -356,7 +356,7 @@
       "volume": 3525869,
       "turnover": 480470169,
       "marketCap": 232753,
-      "yearHigh": 136.635,
+      "yearHigh": 136.64,
       "yearLow": 92.19,
       "pos52": 99,
       "fromHigh": -0.3,
